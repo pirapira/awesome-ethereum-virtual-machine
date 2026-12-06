@@ -109,6 +109,8 @@ Outdated and archived resources have been moved to [STALE.md](./STALE.md).
     - A tool that strives to achieve no false-negatives
 * [L3X](https://github.com/VulnPlanet/l3x)
     - L3X - AI-driven Smart Contract Static Analyzer
+* [Agent Primitives (ap)](https://github.com/xgbtxy/ap)
+    - Zero-dependency pure-Rust CLI and 37-tool Official MCP Server (`io.github.xgbtxy/ap`) with native Solidity (`.sol`) and Vyper (`.vy`/`.vyi`) Tree-sitter AST analysis, inheritance/module mapping, and 7-axis DeFi smart-contract security attack-surface scanning
 
 ## Improvement Proposals
 
