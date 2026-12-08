@@ -109,6 +109,8 @@ Outdated and archived resources have been moved to [STALE.md](./STALE.md).
     - A tool that strives to achieve no false-negatives
 * [L3X](https://github.com/VulnPlanet/l3x)
     - L3X - AI-driven Smart Contract Static Analyzer
+* [Scavenger Security Labs](https://api.leanupjs.org/docs)
+    - Live EVM Bytecode Analyzer, EIP-3009 Settlement-Hook Inspector, and Five-Chain Token Risk Scanner via HTTP x402 and Remote MCP
 
 ## Improvement Proposals
 
