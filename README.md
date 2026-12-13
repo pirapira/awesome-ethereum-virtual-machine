@@ -73,6 +73,7 @@ Outdated and archived resources have been moved to [STALE.md](./STALE.md).
 * [Solidity](https://github.com/ethereum/solidity)
     - The most popular programming language for Ethereum contracts
     - [Awesome Solidity](https://github.com/bkrem/awesome-solidity)
+    - [oksolc](https://github.com/okcontract/oksolc), a provable Solidity compiler written in Zig: build certificates for selected contracts are checked in Lean against [Solidity Spec](https://github.com/okcontract/solidity-spec), a formal model of Solidity
 * [Vyper](https://github.com/vyperlang/vyper)
     - A language with overflow-checking, numeric units but without unlimited loops
 
