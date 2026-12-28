@@ -109,6 +109,8 @@ Outdated and archived resources have been moved to [STALE.md](./STALE.md).
     - A tool that strives to achieve no false-negatives
 * [L3X](https://github.com/VulnPlanet/l3x)
     - L3X - AI-driven Smart Contract Static Analyzer
+* [EVM Decompiler](https://evmdecompiler.buonalabs.com)
+    - A web decompiler for EVM bytecode that follows proxies and shows storage layout and risk signals; free to use, not open source
 
 ## Improvement Proposals
 
